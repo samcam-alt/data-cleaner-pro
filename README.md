@@ -15,7 +15,9 @@ pip install pandas openpyxl
 
 ## Usage
 python data_cleaner_pro.py input.csv -o cleaned.xlsx
+
 python data_cleaner_pro.py data.csv --dedupe-on Email
+
 python data_cleaner_pro.py data.xlsx --missing-number median
 
 ## Notes
